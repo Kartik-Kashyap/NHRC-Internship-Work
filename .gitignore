@@ -1,0 +1,13 @@
+ppt.md
+ppt.pdf
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+{data,assets,pages,utils}
